@@ -6,6 +6,8 @@
 
 > **Disclaimer:** This is an independent, educational portfolio project. It was inspired by the technical requirements of a public job posting for a Data Engineer role at a mining-tech company, used here only as a realistic learning scenario. This project is **not affiliated with, endorsed by, or built for any specific employer**. All data is synthetically generated; no real industrial or proprietary data is used.
 
+> Part of a broader Data Engineering portfolio series — see [all projects](https://github.com/CarlosOrtiz-21) on my profile.
+
 ---
 
 ## 1. What this project does
@@ -198,6 +200,8 @@ uv run pytest -v
 **Autor:** Carlos Ortiz — [GitHub](https://github.com/CarlosOrtiz-21) · [LinkedIn](https://www.linkedin.com/in/carlosortizg/)
 
 > **Aclaración:** Este es un proyecto de portafolio independiente con fines educativos. Fue inspirado en los requisitos técnicos de una oferta de trabajo pública para un rol de Data Engineer en una empresa de tecnología minera, usada aquí únicamente como escenario realista de aprendizaje. Este proyecto **no está afiliado, respaldado, ni fue construido para ningún empleador específico**. Todos los datos son generados sintéticamente; no se usa información industrial o propietaria real.
+
+> Parte de una serie más amplia de portafolio en Data Engineering — ver [todos los proyectos](https://github.com/CarlosOrtiz-21) en mi perfil.
 
 ---
 
